@@ -233,8 +233,8 @@ export default function HoodCleaningPage() {
           <div style={{borderTop:'1px solid var(--gray-light)', paddingTop:'32px'}}>
             <p style={{fontFamily:'var(--font-display)', fontSize:'0.8rem', fontWeight:800, textTransform:'uppercase', letterSpacing:'0.08em', color:'var(--gray-text)', marginBottom:'16px'}}>Related Reading</p>
             <div style={{display:'flex', flexDirection:'column', gap:'8px'}}>
-              <Link href="/blog/restaurant-hood-cleaning-san-diego" style={{fontSize:'0.9rem', color:'var(--rust)', textDecoration:'none'}}>→ Hood Cleaning for San Diego Restaurants: Frequencies, Compliance, and What to Expect</Link>
-              <Link href="/blog/commercial-kitchen-hood-cleaning-san-diego" style={{fontSize:'0.9rem', color:'var(--rust)', textDecoration:'none'}}>→ Commercial Kitchen Hood Cleaning San Diego: The Complete NFPA 96 Guide</Link>
+              <Link href="/blog/how-often-should-restaurant-hood-be-cleaned" style={{fontSize:'0.9rem', color:'var(--rust)', textDecoration:'none'}}>→ How Often Should a Restaurant Hood Be Cleaned?</Link>
+              <Link href="/blog/what-happens-during-hood-cleaning" style={{fontSize:'0.9rem', color:'var(--rust)', textDecoration:'none'}}>→ What Actually Happens During a Commercial Hood Cleaning?</Link>
               <Link href="/services/nfpa-inspection" style={{fontSize:'0.9rem', color:'var(--rust)', textDecoration:'none'}}>→ NFPA 96 Compliance Inspections</Link>
             </div>
           </div>

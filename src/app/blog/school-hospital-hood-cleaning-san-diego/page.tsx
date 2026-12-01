@@ -305,7 +305,6 @@ export default function SchoolHospitalHoodCleaningSanDiego() {
             <div style={{ borderTop: '1px solid var(--gray-light)', paddingTop: '32px', marginTop: '40px' }}>
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '0.8rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--gray-text)', marginBottom: '16px' }}>Related Reading</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-                <Link href="/blog/commercial-kitchen-hood-cleaning-san-diego" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Commercial Kitchen Hood Cleaning San Diego: The Complete NFPA 96 Guide</Link>
                 <Link href="/blog/hood-cleaning-frequency-cooking-type" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Hood Cleaning Frequency by Cooking Type: A Breakdown for San Diego Kitchens</Link>
                 <Link href="/blog/restaurant-compliance-san-diego-guide" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ The Complete Guide to Restaurant Compliance in San Diego County</Link>
                 <Link href="/services/nfpa-inspection" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Our NFPA 96 Inspection Service</Link>

@@ -344,7 +344,7 @@ export default function AfterHoursHoodCleaningSanDiego() {
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '0.8rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--gray-text)', marginBottom: '16px' }}>Related Reading</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
                 <Link href="/blog/emergency-hood-cleaning-san-diego" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Emergency Hood Cleaning San Diego: Same Day Service for Red Tags and Inspections</Link>
-                <Link href="/blog/restaurant-hood-cleaning-san-diego" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Restaurant Hood Cleaning San Diego: Costs, Schedules and What to Expect</Link>
+                <Link href="/industries/restaurants" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Hood Cleaning for San Diego Restaurants</Link>
                 <Link href="/blog/brewery-hood-cleaning-san-diego" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Brewery Hood Cleaning San Diego: NFPA 96 Compliance for Craft Beer Kitchens</Link>
                 <Link href="/services/hood-cleaning" style={{ fontSize: '0.9rem', color: 'var(--rust)', textDecoration: 'none' }}>→ Our Hood Cleaning Service</Link>
               </div>

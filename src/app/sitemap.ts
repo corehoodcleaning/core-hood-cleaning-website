@@ -21,8 +21,6 @@ const BLOG_POSTS = [
   { slug: 'choosing-hood-cleaning-company-san-diego', date: '2025-04-01' },
   { slug: 'restaurant-compliance-san-diego-guide', date: '2025-05-01' },
   { slug: 'hood-cleaning-frequency-cooking-type', date: '2025-05-01' },
-  { slug: 'commercial-kitchen-hood-cleaning-san-diego', date: '2026-05-29' },
-  { slug: 'restaurant-hood-cleaning-san-diego', date: '2026-06-25' },
   { slug: 'emergency-hood-cleaning-san-diego', date: '2026-07-01' },
   { slug: 'brewery-hood-cleaning-san-diego', date: '2026-07-10' },
   { slug: 'after-hours-hood-cleaning-san-diego', date: '2026-07-23' },
@@ -37,11 +35,7 @@ const BLOG_POSTS = [
   { slug: 'kitchen-exhaust-inspection-san-diego', date: '2026-10-01' },
   { slug: 'fire-code-hood-cleaning-san-diego', date: '2026-10-09' },
   { slug: 'exhaust-fan-cleaning-san-diego', date: '2026-10-15' },
-  { slug: 'certified-hood-cleaning-san-diego', date: '2026-10-22' },
-  { slug: 'commercial-kitchen-cleaning-san-diego', date: '2026-10-29' },
   { slug: 'grease-filter-exchange-program-san-diego', date: '2026-11-04' },
-  { slug: 'commercial-kitchen-cleaning-coronado-ca', date: '2026-11-12' },
-  { slug: 'commercial-kitchen-cleaning-la-jolla-ca', date: '2026-11-20' },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -77,13 +77,6 @@ const localBusinessSchema = {
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "NFPA 96 Compliance Inspection"}}
     ]
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "90",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "sameAs": [
     "https://www.google.com/maps/place/Core+Hood+Cleaning"
   ]

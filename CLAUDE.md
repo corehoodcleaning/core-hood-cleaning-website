@@ -168,6 +168,16 @@ The reference template is `emergency-hood-cleaning-san-diego/page.tsx`. Every ne
 - Use card-style FAQ items (background + border + radius per item)
 - Use cards for Related Reading links
 
+## Keyword Ownership Rule (added 2026-12-01)
+
+The Dec 1 2026 SEO diagnosis found blog posts competing with the homepage, service and location pages for the same keywords (example: the homepage ranked 1.4 for "commercial kitchen cleaning san diego" until a blog post on that phrase went up, then fell to 30). Six such posts were retired and 301 redirected (see vercel.json).
+
+- Before picking a blog keyword, read `keywords.owned_by_core_pages` in ~/Desktop/core-services-agents/seo/agent-memory.json. Never target any keyword on that list or a close variant (adding san diego, near me, service, company or a city name).
+- Never write "[service] [city]" or "commercial kitchen cleaning [city]" posts. City intent belongs to /locations/ pages.
+- Blog posts are only for informational operator questions no core page targets.
+- The weekly blog scheduled task is OFF as of 2026-12-01 until Chase turns it back on.
+- Never add aggregateRating or Review markup to layout.tsx or any page (removed 2026-12-01; self-serving review markup breaks Google policy).
+
 ## Do Not
 
 - Reference images that don't exist in `/public/images/`
