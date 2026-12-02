@@ -71,7 +71,7 @@ export default function RestaurantsPage() {
               <div style={{display:'grid', gridTemplateColumns:'1fr 1fr', gap:'16px'}}>
                 {[
                   { n:'325+', label:'Customers Served' },
-                  { n:'90+', label:'Google Reviews' },
+                  { n:'100+', label:'Google Reviews' },
                   { n:'24/7', label:'Emergency Available' },
                   { n:'100%', label:'Photo Documented' },
                 ].map(s => (

@@ -34,50 +34,8 @@ const SERVE = [
 ]
 
 export default function HomePage() {
-  const localBusinessSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'CleaningService',
-    name: 'Core Hood Cleaning',
-    description: 'San Diego NFPA 96 certified commercial kitchen exhaust hood cleaning. Full system service from hood canopy to rooftop fan with photo documentation and compliance certificates on every job.',
-    url: 'https://www.corehoodcleaning.com',
-    telephone: '+18583612570',
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'San Diego',
-      addressRegion: 'CA',
-      addressCountry: 'US'
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 32.7157,
-      longitude: -117.1611
-    },
-    areaServed: [
-      'Pacific Beach', 'La Jolla', 'Mission Valley', 'Downtown San Diego',
-      'Chula Vista', 'Oceanside', 'Carlsbad', 'Escondido', 'El Cajon',
-      'Vista', 'San Marcos', 'National City', 'La Mesa', 'Coronado',
-      'Encinitas', 'Del Mar', 'Miramar', 'Rancho Bernardo', 'Poway', 'Santee'
-    ],
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '00:00',
-      closes: '23:59'
-    },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog',
-      name: 'Commercial Kitchen Exhaust Services',
-      itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial Hood Cleaning', url: 'https://www.corehoodcleaning.com/services/hood-cleaning' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Grease Filter Exchange', url: 'https://www.corehoodcleaning.com/services/filter-exchange' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'NFPA 96 Inspection', url: 'https://www.corehoodcleaning.com/services/nfpa-inspection' } }
-      ]
-    }
-  }
-
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
       <Nav />
 
       {/* HERO clean commercial kitchen background */}
@@ -96,11 +54,11 @@ export default function HomePage() {
             </div>
             <h1 className="hero-title">
               San Diego&apos;s<br />
-              <span className="accent">Premier</span><br />
-              Hood Cleaning
+              <span className="accent">Hood Cleaning</span><br />
+              Company
             </h1>
             <p className="hero-subtitle">
-              NFPA 96 certified commercial kitchen exhaust cleaning.
+              Commercial hood cleaning in San Diego, NFPA 96 certified, from the hood canopy to the rooftop fan.
               Trusted by 325+ customers across San Diego County.
               Same-day and emergency service available.
             </p>
@@ -111,7 +69,7 @@ export default function HomePage() {
             <div className="hero-trust">
               <div className="trust-item"><span className="num">325+</span><span className="label">Customers Served</span></div>
               <div className="trust-divider" />
-              <div className="trust-item"><span className="num">90+</span><span className="label">Google Reviews</span></div>
+              <div className="trust-item"><span className="num">100+</span><span className="label">Google Reviews</span></div>
               <div className="trust-divider" />
               <div className="trust-item"><span className="num">24/7</span><span className="label">Emergency Service</span></div>
             </div>
@@ -216,7 +174,7 @@ export default function HomePage() {
               </p>
               <div className="why-stats">
                 <div className="why-stat"><div className="big">325+</div><div className="small">Customers Served</div></div>
-                <div className="why-stat"><div className="big">90+</div><div className="small">Google Reviews</div></div>
+                <div className="why-stat"><div className="big">100+</div><div className="small">Google Reviews</div></div>
                 <div className="why-stat"><div className="big">24/7</div><div className="small">Emergency Available</div></div>
                 <div className="why-stat"><div className="big">100%</div><div className="small">Photo Documented</div></div>
               </div>

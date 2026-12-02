@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: { absolute: 'About Core Hood Cleaning | NFPA 96 Certified Team in San Diego' },
-  description: 'Meet the NFPA 96 certified team behind Core Hood Cleaning. 90+ Google reviews, 4.9 stars. Full-system kitchen exhaust cleaning with photo proof on every job.',
+  description: 'Meet the NFPA 96 certified team behind Core Hood Cleaning. 100+ Google reviews, 4.9 stars. Full-system kitchen exhaust cleaning with photo proof on every job.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/about' },
 }
 
@@ -59,7 +59,7 @@ export default function AboutPage() {
               </p>
 
               <div style={{display:'grid', gridTemplateColumns:'1fr 1fr', gap:'16px', marginBottom:'40px'}}>
-                {[{n:'325+', l:'Customers Served'},{n:'90+', l:'Google Reviews'},{n:'NFPA 96', l:'Certified Team'},{n:'24/7', l:'Emergency Service'}].map(s => (
+                {[{n:'325+', l:'Customers Served'},{n:'100+', l:'Google Reviews'},{n:'NFPA 96', l:'Certified Team'},{n:'24/7', l:'Emergency Service'}].map(s => (
                   <div key={s.l} style={{background:'var(--off-white)', border:'1px solid var(--gray-light)', borderTop:'3px solid var(--rust)', borderRadius:'8px', padding:'20px', textAlign:'center'}}>
                     <div style={{fontFamily:'var(--font-display)', fontSize:'1.8rem', fontWeight:900, color:'var(--rust)', marginBottom:'4px'}}>{s.n}</div>
                     <div style={{fontSize:'0.78rem', color:'var(--gray-text)', textTransform:'uppercase', letterSpacing:'0.06em', fontWeight:600}}>{s.l}</div>
