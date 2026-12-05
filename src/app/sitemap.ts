@@ -36,6 +36,7 @@ const BLOG_POSTS = [
   { slug: 'fire-code-hood-cleaning-san-diego', date: '2026-10-09' },
   { slug: 'exhaust-fan-cleaning-san-diego', date: '2026-10-15' },
   { slug: 'grease-filter-exchange-program-san-diego', date: '2026-11-04' },
+  { slug: 'hood-not-pulling-smoke', date: '2026-12-04' },
 ]
 
 export default function sitemap(): MetadataRoute.Sitemap {
