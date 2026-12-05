@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'San Diego Restaurant Compliance Guide: Fire Code & Health Code | Core Hood Cleaning',
+  title: 'Restaurant Compliance Guide',
   description: 'The complete San Diego restaurant compliance guide. Covers NFPA 96 fire code, County Environmental Health requirements, what inspectors check, violations, and documentation.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/restaurant-compliance-san-diego-guide' }
 }

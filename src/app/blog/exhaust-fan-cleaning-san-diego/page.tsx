@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: "Exhaust Fan Cleaning San Diego: Rooftop Fan Service for Commercial Kitchens | Core Hood Cleaning",
+  title: "Exhaust Fan Cleaning",
   description: "Exhaust fan cleaning in San Diego by an NFPA 96 certified crew. What fan cleaning includes, how often it is required, hinge kits, grease containment, and documentation. Call (858) 361-2570.",
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/exhaust-fan-cleaning-san-diego' },
 }

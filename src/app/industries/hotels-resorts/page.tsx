@@ -3,7 +3,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for San Diego Hotels & Resorts | Core Hood Cleaning',
+  title: 'Hotel & Resort Hood Cleaning',
   description: 'Professional hood cleaning for San Diego hotels and resorts. We coordinate with property management, meet brand standards, and deliver full NFPA 96 documentation. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/hotels-resorts' }
 }

@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Restaurant Fire Prevention San Diego: The Complete Grease Fire Safety Guide | Core Hood Cleaning',
+  title: 'Restaurant Fire Prevention',
   description: 'Grease fires are the #1 cause of restaurant fires in California. How to protect your San Diego restaurant with the right exhaust maintenance plan, fire suppression setup, and NFPA 96 compliance.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/restaurant-fire-prevention-san-diego' }
 }

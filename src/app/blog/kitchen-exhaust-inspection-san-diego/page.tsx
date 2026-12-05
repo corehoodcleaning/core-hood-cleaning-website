@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Kitchen Exhaust Inspection San Diego: What Inspectors Check and How to Pass | Core Hood Cleaning',
+  title: 'Kitchen Exhaust Inspection',
   description: 'A kitchen exhaust inspection checks the hood, filters, duct, rooftop fan, access panels, and clearances against NFPA 96. Here is who inspects, what they look for, and how to pass. Call (858) 361 2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/kitchen-exhaust-inspection-san-diego' },
 }

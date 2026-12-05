@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: "Fire Code Hood Cleaning San Diego: What the Fire Code Requires and How to Stay Compliant | Core Hood Cleaning",
+  title: "Fire Code Hood Cleaning",
   description: "What the California Fire Code and NFPA 96 require for hood cleaning in San Diego: cleaning intervals, who enforces, documentation, and what happens when a kitchen falls short. Call (858) 361-2570.",
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/fire-code-hood-cleaning-san-diego' },
 }

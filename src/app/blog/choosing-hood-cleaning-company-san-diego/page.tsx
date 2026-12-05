@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'How to Choose a Hood Cleaning Company in San Diego | Core Hood Cleaning',
+  title: { absolute: 'How to Choose a Hood Cleaning Company | Core Hood Cleaning' },
   description: 'What to look for when hiring a commercial hood cleaning company in San Diego. Certifications, red flags, what questions to ask, and why documentation matters for compliance.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/choosing-hood-cleaning-company-san-diego' }
 }

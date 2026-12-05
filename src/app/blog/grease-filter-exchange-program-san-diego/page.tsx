@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Grease Filter Exchange Program San Diego: How It Works for Restaurants | Core Hood Cleaning',
+  title: { absolute: 'Grease Filter Exchange Program | Core Hood Cleaning' },
   description: 'How a grease filter exchange program works for San Diego restaurants: schedules, filter sizing, what is covered, what is not, and what records to keep. NFPA 96 certified. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/grease-filter-exchange-program-san-diego' },
 }
