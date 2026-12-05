@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hotel Hood Cleaning San Diego: NFPA 96 Compliance for Resort and Hotel Kitchens | Core Hood Cleaning',
+  title: 'Hotel Hood Cleaning',
   description: 'Banquet kitchens, restaurant outlets, room service, and pool bars all fall under NFPA 96. Core Hood Cleaning services hotels and resorts across San Diego County on schedules built around guests and events.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/hotel-hood-cleaning-san-diego' },
 }

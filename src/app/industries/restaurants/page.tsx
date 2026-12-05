@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for San Diego Restaurants | Core Hood Cleaning',
+  title: 'Restaurant Hood Cleaning',
   description: 'NFPA 96 certified commercial hood cleaning for restaurants across San Diego County. From Oceanside down to Coronado, we serve all sizes and cuisines. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/restaurants' }
 }

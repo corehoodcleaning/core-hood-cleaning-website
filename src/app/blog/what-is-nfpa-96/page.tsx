@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: "What Is NFPA 96? A Restaurant Owner's Plain-English Guide | Core Hood Cleaning",
+  title: { absolute: "What Is NFPA 96? A Plain-English Guide | Core Hood Cleaning" },
   description: 'NFPA 96 is the fire code standard every commercial kitchen must follow. Plain-English breakdown of what it requires, which sections affect restaurants, and how San Diego enforces it.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/what-is-nfpa-96' }
 }

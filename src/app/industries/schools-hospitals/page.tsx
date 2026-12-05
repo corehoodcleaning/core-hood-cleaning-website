@@ -3,7 +3,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for Schools & Hospitals in San Diego | Core Hood Cleaning',
+  title: { absolute: 'Hood Cleaning for Schools & Hospitals | Core Hood Cleaning' },
   description: 'Certified, documented hood cleaning for institutional kitchens in San Diego. Schools, hospitals, and universities require compliance you can file. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/schools-hospitals' }
 }

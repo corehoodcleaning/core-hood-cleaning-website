@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning Certificate of Compliance San Diego: What Inspectors Actually Ask For | Core Hood Cleaning',
+  title: 'Hood Cleaning Certificate',
   description: 'Your hood cleaning certificate is the proof fire marshals, health inspectors, and insurance carriers require. Here is what NFPA 96 says it must contain and how to keep yours current in San Diego.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/hood-cleaning-certificate-of-compliance-san-diego' },
 }

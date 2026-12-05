@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'San Diego Restaurant Health Inspection Checklist 2026 | Core Hood Cleaning',
+  title: { absolute: 'Restaurant Health Inspection Checklist | Core Hood Cleaning' },
   description: 'The complete San Diego County health inspection checklist for restaurants. What inspectors score, how the grading system works, common violations, and how to prepare your kitchen exhaust system.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/health-inspection-checklist-san-diego' }
 }

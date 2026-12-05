@@ -3,7 +3,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for Commercial Commissaries in San Diego | Core Hood Cleaning',
+  title: 'Commissary Hood Cleaning',
   description: 'High-frequency NFPA 96 certified hood cleaning for commercial commissaries and food production facilities in San Diego County. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/commissaries' }
 }

@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'After Hours Hood Cleaning San Diego: Nighttime Service for Restaurants & Bars | Core Hood Cleaning',
+  title: 'After Hours Hood Cleaning',
   description: 'Core Hood Cleaning offers after hours and overnight hood cleaning throughout San Diego County so your kitchen stays open during business hours. NFPA 96 certified. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/after-hours-hood-cleaning-san-diego' },
 }

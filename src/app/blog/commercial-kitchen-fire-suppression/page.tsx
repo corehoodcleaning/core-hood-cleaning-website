@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Commercial Kitchen Fire Suppression Systems: What San Diego Restaurants Need to Know | Core Hood Cleaning',
+  title: { absolute: 'Commercial Kitchen Fire Suppression | Core Hood Cleaning' },
   description: 'How commercial kitchen fire suppression systems work, NFPA 96 inspection requirements, the link between hood cleaning and suppression system effectiveness, and what San Diego inspectors check.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/commercial-kitchen-fire-suppression' }
 }
