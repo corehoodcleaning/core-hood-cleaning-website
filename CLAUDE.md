@@ -12,20 +12,14 @@
 cd ~/Desktop/core-hood-cleaning-website && git add . && git commit -m "<message>" && git push
 ```
 
-## Weekly SEO Workflow
+## Blog Posts and SEO Changes Run in Core OS (since 2026-12-05)
 
-This runs on an automated Thursday schedule (scheduled task "Weekly seo blog post"). It is fully autonomous end to end — no review step, no clipboard, no waiting on Chase. Confirmed by Chase on 2026-09-25.
+Blog posts and SEO fixes are no longer written by a Claude scheduled task. They run in Core OS (os.corehoodcleaning.com, repo `corehoodcleaning/core-hood-os`). The old Claude task "Weekly seo blog post" is retired and must stay off.
 
-1. Claude pulls real query level Search Console data with the `google-search-console` MCP for keyword gap analysis (see "Search Console data" below)
-2. Claude analyzes for keyword gaps and opportunities against agent-memory.json active_targets
-3. Claude writes 1 new blog post as a `.tsx` file targeting an opportunity keyword
-4. Claude updates `src/app/blog/page.tsx` POSTS array
-5. Claude updates `src/app/sitemap.ts` with the new post
-6. Claude updates `agent-memory.json` in ~/Desktop/core-services-agents/seo/ (the master copy) to track the keyword as active
-7. Claude verifies the new post against the hard rules and template below
-8. Claude commits and pushes directly: `cd ~/Desktop/core-hood-cleaning-website && git add . && git commit -m "Add [slug] blog post" && git push` — run this itself via the device shell, do not hand it to Chase
-9. Vercel auto-deploys from the push
-10. Claude notifies Chase with what was published and a link, after the fact — this is a status update, not a request for approval
+- **Blog writer** (Core OS, Marketing > SEO > Blog writer): Thursdays, every 14 days, alternating a new post and a refresh of an existing post. Topics are operator questions only, checked against the keywords our main pages own and against Search Console (any search where `/`, `/services`, `/industries` or `/locations` gets impressions is off limits). Each post is opened as a pull request on branch `seo-blog-<id>`, checked on the Vercel preview, and merged only after approval (Chase approves the first 2; after that ready posts merge on their own). Nothing new is published during a Google ranking update or for 14 days after one ends.
+- **SEO fixer** (Core OS, Marketing > SEO > Fixes): title, description and other on-page fixes arrive as pull requests on branch `seo-fix-<id>`. At most 2 changes (fixes plus blog posts) go live per week, and the same field on the same page is not changed again within 28 days.
+- **Do not** write or push blog posts from a Claude session, and do not hand-edit a page that has an open `seo-fix-` or `seo-blog-` pull request. If Chase asks for a manual SEO change, tell him to log it in Core OS as a manual change so the weekly limit and cool-down count it.
+- The template and style rules below are still the source of truth: Core OS copies them into its writer and checks every post against them. Change a rule here and in Core OS (`src/lib/seo/blog-rules.ts`) together.
 
 ## File Structure Reference
 
@@ -172,10 +166,10 @@ The reference template is `emergency-hood-cleaning-san-diego/page.tsx`. Every ne
 
 The Dec 1 2026 SEO diagnosis found blog posts competing with the homepage, service and location pages for the same keywords (example: the homepage ranked 1.4 for "commercial kitchen cleaning san diego" until a blog post on that phrase went up, then fell to 30). Six such posts were retired and 301 redirected (see vercel.json).
 
-- Before picking a blog keyword, read `keywords.owned_by_core_pages` in ~/Desktop/core-services-agents/seo/agent-memory.json. Never target any keyword on that list or a close variant (adding san diego, near me, service, company or a city name).
+- Owned keywords now live in Core OS (Supabase table `os_seo_keywords`, kind `owned`), seeded from `keywords.owned_by_core_pages` in core-services-agents/seo/agent-memory.json. Never target any of them or a close variant (adding san diego, near me, service, company or a city name).
 - Never write "[service] [city]" or "commercial kitchen cleaning [city]" posts. City intent belongs to /locations/ pages.
 - Blog posts are only for informational operator questions no core page targets.
-- The weekly blog scheduled task is OFF as of 2026-12-01 until Chase turns it back on.
+- The old Claude blog task was turned off 2026-12-01 and replaced by the Core OS blog writer on 2026-12-05 (see above).
 - Never add aggregateRating or Review markup to layout.tsx or any page (removed 2026-12-01; self-serving review markup breaks Google policy).
 
 ## Do Not
@@ -184,23 +178,17 @@ The Dec 1 2026 SEO diagnosis found blog posts competing with the homepage, servi
 - Use CSS class names not defined in `globals.css`
 - State specific pricing unless Chase provides current numbers
 - Repeat a keyword already tracked as `active` in `agent-memory.json`
-- Push to git for anything OTHER than the automated Thursday weekly SEO blog post — for ad hoc work in a live conversation, always use the clipboard flow so Chase reviews and runs it himself. Exception: the weekly SEO blog post workflow commits and pushes automatically without waiting for review, per Chase's explicit request on 2026-09-25.
+- Push to git from a Claude session. For ad hoc work in a live conversation, always use the clipboard flow so Chase reviews and runs it himself, or open a pull request for him to merge. Blog posts and SEO fixes come only from Core OS pull requests.
 
-## Git Lock Rule (weekly SEO deploy)
+## Git Lock Rule
 
-Learned 2026-10-01: a read only `git status` run from the sandbox left an empty `.git/index.lock` that it could not delete, which made the real `git add` fail.
-
-- Do NOT run `git status`, `git diff`, `git log`, `git fetch` or any other git command in this repo before the deploy. Verify changes by checking files directly, not with git.
-- If git is needed before the deploy, use `git --no-optional-locks status` (it does not create a lock file).
-- Deploy step order: (1) check `ls .git/index.lock`. If it exists AND is zero bytes AND no git process is running, call device_request_delete_permission for the website folder, then `rm .git/index.lock`. If it is not empty or a git process is running, stop and report. (2) Run `git add . && git commit -m "Add [slug] blog post" && git push`.
-- Never force anything, never use `--force`, never delete anything in `.git` other than an empty stale `index.lock`.
+Learned 2026-10-01: a read only `git status` run from the sandbox left an empty `.git/index.lock` that it could not delete, which made the next `git add` fail. When git is needed on Chase's Mac copy, use `git --no-optional-locks status`. Never force anything and never delete anything in `.git`.
 
 ## Search Console data
 
-Primary source: the `google-search-console` MCP (read only, connected 2026-10-02). Site: `sc-domain:corehoodcleaning.com`.
+Core OS pulls Search Console and GA4 every morning (Marketing > SEO), so check there first. For ad hoc questions in a Claude session, the `google-search-console` MCP (read only, connected 2026-10-02) also works. Site: `sc-domain:corehoodcleaning.com`.
 
 - Call `gsc_search_analytics` with `dimensions: ["query"]`, `row_limit: 500` and a 28 day window that ends 3 days ago (Search Console data lags 2 to 3 days). Call it again with `dimensions: ["page"]` to see which pages get the impressions.
-- Good blog targets are queries with real impressions but few clicks or a position beyond page one. Check them against `agent-memory.json` active_targets before picking one.
 - After a deploy, `gsc_inspect_url` can confirm whether the new post is indexed.
 - If the tool returns an error such as `accessNotConfigured` or "No properties visible", say so in the status update instead of guessing.
 
