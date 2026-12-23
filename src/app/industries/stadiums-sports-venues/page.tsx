@@ -3,7 +3,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for San Diego Stadiums & Sports Venues | Core Hood Cleaning',
+  title: 'Stadium Hood Cleaning',
   description: 'NFPA 96 certified hood cleaning for stadium concession kitchens and sports venue food service in San Diego. Event-calibrated cleaning schedules. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/stadiums-sports-venues' }
 }

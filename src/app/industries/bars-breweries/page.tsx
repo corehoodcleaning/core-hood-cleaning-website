@@ -3,7 +3,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning for San Diego Bars & Breweries | Core Hood Cleaning',
+  title: 'Bar & Brewery Hood Cleaning',
   description: 'NFPA 96 certified hood cleaning for bars and craft breweries in San Diego. After-hours and weekend service that works around your schedule. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/industries/bars-breweries' }
 }

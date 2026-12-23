@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Food Truck Hood Cleaning San Diego: NFPA 96 Compliance for Mobile Kitchens | Core Hood Cleaning',
+  title: 'Food Truck Hood Cleaning',
   description: 'Food trucks with grills, fryers, or flat tops need NFPA 96 compliant hood cleaning too. Core Hood Cleaning services mobile kitchens across San Diego County. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/food-truck-hood-cleaning-san-diego' },
 }

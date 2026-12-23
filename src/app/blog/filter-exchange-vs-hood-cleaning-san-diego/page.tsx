@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Filter Exchange vs Hood Cleaning: What San Diego Kitchens Actually Need | Core Hood Cleaning',
+  title: { absolute: 'Filter Exchange vs Hood Cleaning | Core Hood Cleaning' },
   description: 'Filter exchange and full system hood cleaning are two different services and one does not replace the other. Here is what each covers, what NFPA 96 requires, and how they work together. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/filter-exchange-vs-hood-cleaning-san-diego' },
 }

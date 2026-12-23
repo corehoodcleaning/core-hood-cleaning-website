@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Commissary Kitchen Hood Cleaning San Diego: NFPA 96 for Shared Use Kitchens | Core Hood Cleaning',
+  title: { absolute: 'Commissary Kitchen Hood Cleaning | Core Hood Cleaning' },
   description: 'Ghost kitchens, food truck commissaries, and shared use facilities all fall under NFPA 96. Core Hood Cleaning services commissary kitchens across San Diego County with documentation built for every tenant. Call (858) 361 2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/commissary-kitchen-hood-cleaning-san-diego' },
 }

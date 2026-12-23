@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'How Often Should a Restaurant Hood Be Cleaned? Complete NFPA 96 Schedule Guide | Core Hood Cleaning',
+  title: { absolute: 'How Often to Clean a Restaurant Hood | Core Hood Cleaning' },
   description: 'NFPA 96 sets restaurant hood cleaning frequency: monthly for high-volume, quarterly for most restaurants, semi-annually for low-volume. Full guide with compliance consequences and San Diego enforcement.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/how-often-should-restaurant-hood-be-cleaned' }
 }

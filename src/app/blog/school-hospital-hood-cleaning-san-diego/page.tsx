@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'School and Hospital Hood Cleaning San Diego: NFPA 96 for Institutional Kitchens | Core Hood Cleaning',
+  title: { absolute: 'School and Hospital Hood Cleaning | Core Hood Cleaning' },
   description: 'Cafeterias, hospital kitchens, and commissaries all fall under NFPA 96. Core Hood Cleaning services institutional kitchens across San Diego County with scheduling built around your operating hours.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/school-hospital-hood-cleaning-san-diego' },
 }

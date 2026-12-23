@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Kitchen Exhaust Duct Cleaning San Diego: What Happens Above the Hood | Core Hood Cleaning',
+  title: 'Kitchen Exhaust Duct Cleaning',
   description: 'The hood is the part you can see. NFPA 96 covers the whole system, including the duct run and the rooftop fan. Here is what kitchen exhaust duct cleaning involves in San Diego and how to tell whether yours was actually done.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/kitchen-exhaust-duct-cleaning-san-diego' },
 }

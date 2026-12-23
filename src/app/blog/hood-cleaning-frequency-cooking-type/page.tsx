@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Hood Cleaning Frequency by Cooking Type: NFPA 96 Equipment Guide | Core Hood Cleaning',
+  title: { absolute: 'Hood Cleaning Frequency by Cooking Type | Core Hood Cleaning' },
   description: 'NFPA 96 sets hood cleaning frequency by cooking type and equipment — not by calendar. Fryers, woks, grills, ovens, and solid fuel all require different intervals. Here is the complete breakdown.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/hood-cleaning-frequency-cooking-type' }
 }

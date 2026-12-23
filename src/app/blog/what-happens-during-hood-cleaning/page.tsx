@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'What Happens During a Commercial Hood Cleaning? Step-by-Step Guide | Core Hood Cleaning',
+  title: { absolute: 'What Happens During a Hood Cleaning | Core Hood Cleaning' },
   description: 'What does a professional hood cleaning actually cover? Step-by-step breakdown of the full NFPA 96 process — from protective setup to rooftop fan service and compliance documentation.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/what-happens-during-hood-cleaning' }
 }

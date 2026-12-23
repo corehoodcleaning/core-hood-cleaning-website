@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Grease Trap vs Hood Cleaning: What\'s the Difference? | Core Hood Cleaning San Diego',
+  title: 'Grease Trap vs Hood Cleaning',
   description: 'Grease traps and hood cleaning serve different purposes, target different grease, and have separate compliance requirements. Here is what each does and which you need.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/grease-trap-vs-hood-cleaning' }
 }

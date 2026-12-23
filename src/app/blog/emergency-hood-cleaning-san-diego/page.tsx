@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Emergency Hood Cleaning San Diego: Same-Day Service for Red Tags & Inspections | Core Hood Cleaning',
+  title: 'Emergency Hood Cleaning',
   description: 'Red-tagged by the fire marshal? Failed a health inspection? Core Hood Cleaning offers same-day emergency hood cleaning throughout San Diego County. Call (858) 361-2570.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/emergency-hood-cleaning-san-diego' },
 }

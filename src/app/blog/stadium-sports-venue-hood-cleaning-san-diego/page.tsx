@@ -4,7 +4,7 @@ import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Stadium and Sports Venue Hood Cleaning San Diego: NFPA 96 for Concession Kitchens | Core Hood Cleaning',
+  title: 'Stadium & Venue Hood Cleaning',
   description: 'Concourse concessions, suite level kitchens, and clubhouse grills all fall under NFPA 96. Core Hood Cleaning services stadiums, arenas, and sports venues across San Diego County on schedules built around your event calendar.',
   alternates: { canonical: 'https://www.corehoodcleaning.com/blog/stadium-sports-venue-hood-cleaning-san-diego' },
 }
